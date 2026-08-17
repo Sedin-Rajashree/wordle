@@ -3,5 +3,15 @@
     "won": true,
     "attempts": 4,
     "word": "sugar"
+  },
+  {
+    "won": false,
+    "attempts": 6,
+    "word": "silly"
+  },
+  {
+    "won": true,
+    "attempts": 3,
+    "word": "bliss"
   }
 ]

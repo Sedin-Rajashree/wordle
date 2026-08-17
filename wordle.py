@@ -1,17 +1,8 @@
 import random
 import sys
 from pathlib import Path
-
 from game import Game
-
-try:
-    from history import GameHistory
-except ModuleNotFoundError:
-    import pathlib
-    import sys
-    possible_path = pathlib.Path(__file__).resolve().parent.parent / "wordle"
-    sys.path.append(str(possible_path))
-    from history import GameHistory
+from history import GameHistory
 
 WORDLIST_PATH = Path(__file__).with_name("words.txt")
 
@@ -22,7 +13,7 @@ def load_wordlist(path: Path) -> list[str]:
     words = [line.strip().lower() for line in path.read_text(encoding="utf-8").splitlines()]
     for w in words:
         if len(w) != 5:
-            raise ValueError(f"Invalid word length in word list: '{w}'")
+            raise ValueError(f"Invalid word length inword list: '{w}'")
     return words
 
 
